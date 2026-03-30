@@ -1,0 +1,5 @@
+{
+  "name": "CardioPulse AD8232 ECG Monitor",
+  "description": "A clinical-grade single-lead ECG analysis system for AD8232 + ESP8266 hardware, featuring real-time waveform visualization and Gemini-powered rhythm interpretation.",
+  "requestFramePermissions": []
+}
