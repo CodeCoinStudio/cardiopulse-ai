@@ -62,12 +62,6 @@ npm install
 cp .env.example .env
 ```
 
-Edit `.env` and add your API key:
-```
-GEMINI_API_KEY=your_api_key_here
-JWT_SECRET=your_secret_key_here
-```
-
 ### 4. Run the application
 ```bash
 npm run dev
