@@ -184,11 +184,3 @@ interpreted by a qualified clinician.
 - Rajpurkar et al. (2017) — CNN for arrhythmia detection
 
 ---
-
-## 📄 License
-
-MIT License — see LICENSE file for details.
-
----
-
-**Made with ❤️ for accessible cardiac monitoring**
